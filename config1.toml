@@ -1,0 +1,35 @@
+# CAPTCHA Solver Configuration
+captcha_solver_api = "capsolver"  # [capmonster, capsolver] The CAPTCHA-solving service provider
+anti_captcha_api_key = "417a60094923c1a0a463df174e2bcadb"  # API key for the CAPTCHA solver service
+
+# do not chnage this
+SITE_KEY = '6Lf6CLIkAAAAAKzJGpTdrJO1ZglKivvyMUbfeAEA'
+
+# Proxy Settings
+use_proxy = true
+use_proxy_api = false  # [true, false] Enable API for dynamic proxies
+use_dynamic_proxy = false
+proxy_token = "b0mfnaxej9p4w4ml7ysp23q8nhiqvvc2kfu32sfx" # Token for proxy authentication
+proxy_geo_code = "pt"  # ["cv", "pt"] Two-letter country code for proxy location
+proxy_super_param = true  # [true, false] Use high-quality "super" proxies if available
+proxy_transparency = false  # [true, false] Hide response transparency for the proxy
+# Booking Information
+consular_post_id = "5084"  # ["5084","3088"] ID of the consular post where the booking is requested
+nationality_of_country= "CPV"
+country_of_residence = "CVP"  # ["CPV","FRA"] Three-letter code for the user's country of residence
+intended_date_of_arrival = "2025/12/29"  # [YYYY/MM/DD] Intended date of arrival
+duration_of_stay = "7"
+days_before_arrival = "1"
+target_booking_date = ""  # [YYYY/MM/DD, ""] Date to target for booking; empty if not specific
+
+# Additional Settings (Do not change, except language)
+language = "PT"  # ["ENG", "PT"] Language code for the application
+second_form_json_file = "second_form_mapping_2.json"
+proxy_file_path = "verified_proxies.txt"  # File path to the list of proxies
+creds_file_path = "creds_2.csv"  # File path to user credentials data
+log_level = "INFO"  # [DEBUG, INFO] Logging level for the application
+
+# Logger configs do not change
+logger_console_level = "INFO"  # [DEBUG, INFO] Logging level for the application
+logger_file_level = "INFO"
+log_to_file = false
